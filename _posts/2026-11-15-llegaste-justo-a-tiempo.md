@@ -8,6 +8,9 @@ category: Actualidad
 portada: true
 image: /assets/img/articulos/llegaste-justo-a-tiempo.jpg
 image_portada: /assets/img/articulos/llegaste-justo-a-tiempo/portada-horizontal.jpg
+image_portada_movil: /assets/img/articulos/llegaste-justo-a-tiempo/portada-movil.jpg
+image_carrusel: /assets/img/articulos/llegaste-justo-a-tiempo/carrusel.jpg
+image_carrusel_posicion: 72% center
 image_portada_alt: 'Llegaste justo a tiempo. Drástica disminución de católicos en Cusco. Collage con el papa León XIV en rojo, la Catedral del Cusco en azul, la pileta del Inca en dorado y el muro de Sacsayhuamán en gris.'
 image_caption: 'Collage: Ciudad Sur. Fotos (Wikimedia Commons): Edgar Beltrán / The Pillar, CC BY-SA 4.0; Andreacpsa, CC BY-SA 4.0; Diego Delso, CC BY-SA 4.0.'
 numero: null

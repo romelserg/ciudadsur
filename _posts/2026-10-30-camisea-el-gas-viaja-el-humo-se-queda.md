@@ -5,7 +5,8 @@ date: 2026-10-30
 category: Actualidad
 portada: false
 image: /assets/img/articulos/camisea-el-gas-viaja-el-humo-se-queda.jpg
-image_caption: 'Izquierda: hornilla de gas natural (foto referencial, dominio público). Derecha: cocina de leña en Acora, Puno (foto referencial, TeshTesh, CC BY-SA 4.0). Wikimedia Commons.'
+image_portada_movil: /assets/img/articulos/camisea/portada-movil.jpg
+image_caption: 'Hornilla de gas natural (foto referencial, dominio público) y cocina de leña en Acora, Puno (foto referencial, TeshTesh, CC BY-SA 4.0). Wikimedia Commons.'
 author_image: /assets/img/articulos/autores/ciudad-sur.png
 numero: null
 ---
