@@ -8,6 +8,9 @@ category: Actualidad
 portada: true
 image: /assets/img/articulos/el-sueldo-no-me-alcanza.jpg
 image_portada: /assets/img/articulos/el-sueldo-no-me-alcanza-portada.jpg
+image_portada_movil: /assets/img/articulos/el-sueldo-no-me-alcanza-portada-movil.jpg
+image_carrusel: /assets/img/articulos/el-sueldo-no-me-alcanza-carrusel.jpg
+image_carrusel_posicion: 64% center
 image_portada_alt: 'El sueldo no me alcanza. Registro de inflación en Cusco. Recreación 3D de la fachada del antiguo supermercado Mega, con su estacionamiento.'
 image_caption: 'Recreación 3D del antiguo supermercado Mega del Cusco. Ilustración: Ciudad Sur.'
 numero: null

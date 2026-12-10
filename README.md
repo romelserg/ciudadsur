@@ -29,6 +29,13 @@ Aquí va el texto del artículo. Cada párrafo se separa con una línea en blanc
 
 - `category` debe ser una de estas: `Actualidad`, `Social`, `Arte & Cultura`, `Proyectos Especiales`.
 - Opcionales: `numero: 529` (número de edición), `author_image:` (foto del autor), `image_caption: "Foto: ..."` (crédito de la foto).
+- Portadas distintas para celular y laptop (opcionales):
+  - `image_portada:` imagen de la cabecera de la nota en laptop (horizontal). Si falta, se usa `image`.
+  - `image_portada_movil:` cabecera en celular, cuadrada o vertical (por ejemplo 900 × 900), con el título grande.
+  - `image_carrusel:` imagen del carrusel de la portada del sitio, **sin texto** (el sitio pone el título encima).
+  - `image_carrusel_movil:` otra imagen para el carrusel en celular, vertical. Si falta, se recorta la de `image_carrusel`.
+  - `image_carrusel_posicion:` qué parte de la imagen se ve en celular, por ejemplo `64% center`.
+  - `image` sigue siendo la imagen para compartir en WhatsApp y Facebook (1200 × 630, menos de 300 KB).
 
 Los artículos más recientes aparecen automáticamente en el carrusel de la portada.
 

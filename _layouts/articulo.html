@@ -25,7 +25,11 @@ layout: default
   {% if page.image %}
   {% comment %} image_portada: imagen propia para la cabecera de la nota (p. ej. vertical); image sigue sirviendo para tarjetas y la portada del sitio {% endcomment %}
   <figure class="articulo-portada{% if page.image_portada_vertical %} vertical{% endif %}">
-    <img src="{{ page.image_portada | default: page.image | relative_url }}" alt="{{ page.image_portada_alt | default: page.title | escape }}">
+    {% comment %} image_portada_movil: versión para celular (cuadrada o vertical) de la imagen de cabecera {% endcomment %}
+    <picture>
+      {% if page.image_portada_movil %}<source media="(max-width: 576px)" srcset="{{ page.image_portada_movil | relative_url }}">{% endif %}
+      <img src="{{ page.image_portada | default: page.image | relative_url }}" alt="{{ page.image_portada_alt | default: page.title | escape }}">
+    </picture>
     {% if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{% endif %}
   </figure>
   {% endif %}

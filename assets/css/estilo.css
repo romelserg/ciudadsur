@@ -81,6 +81,11 @@ h1, h2, h3, .cardo { font-family: "Cardo", serif; }
 #carrusel .carousel-item {
   background: var(--borgona) center / cover no-repeat;
 }
+@media (max-width: 576px) {
+  #carrusel .carousel-item { background-position: var(--pos-movil, center); }
+  #carrusel .carousel-item[style*="--fondo-movil"] { background-image: var(--fondo-movil) !important; }
+  .articulo-portada picture img { max-height: none; }
+}
 #carrusel .carousel-item::before {
   content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .6);
 }

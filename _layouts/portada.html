@@ -15,7 +15,7 @@ layout: default
   <div class="carousel-inner">
     {% for art in destacados %}
     <div class="carousel-item{% if forloop.first %} active{% endif %}"
-         {% if art.image %}style="background-image:url('{{ art.image | relative_url }}')"{% endif %}>
+         {% if art.image %}style="background-image:url('{{ art.image_carrusel | default: art.image | relative_url }}'){% if art.image_carrusel_movil %};--fondo-movil:url('{{ art.image_carrusel_movil | relative_url }}'){% endif %}{% if art.image_carrusel_posicion %};--pos-movil:{{ art.image_carrusel_posicion }}{% endif %}"{% endif %}>
       <div class="carrusel-texto">
         <h2>{{ art.title }}</h2>
         <p>{{ art.author }}</p>
