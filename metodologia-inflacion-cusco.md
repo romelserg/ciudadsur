@@ -4,7 +4,7 @@ title: 'Metodología: El sueldo no me alcanza'
 permalink: /metodologia/inflacion-cusco
 ---
 
-Esta página explica cómo calculamos cada cifra de la nota [«El sueldo no me alcanza»](/post/el-sueldo-no-me-alcanza) y permite descargar los datos. Si encuentras un error, escríbenos a [ciudadsur@gmail.com](mailto:ciudadsur@gmail.com): lo revisamos y, si corresponde, lo corregimos y lo anotamos al final de esta página.
+Esta página explica cómo calculamos cada cifra de la nota [«El sueldo no me alcanza»](/post/el-sueldo-no-me-alcanza) y permite descargar los datos. Si encuentras un error, escríbenos a [contacto@ciudadsur.pe](mailto:contacto@ciudadsur.pe): lo revisamos y, si corresponde, lo corregimos y lo anotamos al final de esta página.
 
 Distinguimos dos tipos de cifras. Las **observadas** salen directamente de una fuente. Las **estimadas** resultan de un cálculo nuestro con supuestos, y lo decimos cada vez.
 

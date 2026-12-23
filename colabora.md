@@ -8,7 +8,7 @@ Ciudad Sur es un espacio abierto a las voces del Sur. Si escribes crónicas, ens
 
 ## ¿Cómo enviar tu propuesta?
 
-Escríbenos a **[ciudadsur@gmail.com](mailto:ciudadsur@gmail.com)** con:
+Escríbenos a **[contacto@ciudadsur.pe](mailto:contacto@ciudadsur.pe)** con:
 
 - Tu nombre y una breve presentación.
 - El texto en formato Word o Google Docs.

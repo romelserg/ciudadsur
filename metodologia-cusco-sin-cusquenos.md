@@ -4,7 +4,7 @@ title: 'Metodología: Lo lograron, Cusco sin cusqueños'
 permalink: /metodologia/cusco-sin-cusquenos
 ---
 
-Esta página explica cómo calculamos cada cifra de la nota [«Lo lograron: Cusco sin cusqueños»](/post/lo-lograron-cusco-sin-cusquenos) y permite descargar los datos. Si encuentras un error, escríbenos a [ciudadsur@gmail.com](mailto:ciudadsur@gmail.com): lo revisamos y, si corresponde, lo corregimos y lo anotamos al final de esta página.
+Esta página explica cómo calculamos cada cifra de la nota [«Lo lograron: Cusco sin cusqueños»](/post/lo-lograron-cusco-sin-cusquenos) y permite descargar los datos. Si encuentras un error, escríbenos a [contacto@ciudadsur.pe](mailto:contacto@ciudadsur.pe): lo revisamos y, si corresponde, lo corregimos y lo anotamos al final de esta página.
 
 ## 1. Población
 
